@@ -5,7 +5,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
-const entry = 'Buy this diamond-cut ice slide for your mate, penguin: she gets a grand entrance, while every rival presents a pebble like it is artisanal jewelry.';
+const entry = 'Penguin, buy this diamond-cut ice slide for your mate: she gets a grand entrance, while every rival presents a pebble like it is artisanal jewelry.';
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 fs.mkdirSync(outputDir, { recursive: true });

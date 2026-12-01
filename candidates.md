@@ -52,4 +52,4 @@ object posing as a proposal).
 The second draft's floor explanation is clear but familiar. The final wording
 keeps the premium slide and the mate's entrance, then gives the judge a fresher
 status joke: ordinary courtship pebbles are being marketed as artisanal jewelry.
-The final line is 151 characters, comfortably within the limit.
+The final line is 147 characters, comfortably within the limit.
